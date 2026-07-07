@@ -17,7 +17,6 @@
 ### Схема сети
 Обе ВМ подключены к внутренней сети VirtualBox `keepalived-net` (192.168.100.0/24).
 
-![Схема сети](img/network-topology.png)
 
 ### Установка и запуск Suricata
 
